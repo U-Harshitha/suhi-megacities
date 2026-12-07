@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: suhi-megacities
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: .
